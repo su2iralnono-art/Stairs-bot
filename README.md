@@ -14,3 +14,4 @@
 
 빌드: GitHub 에 올리면 Actions 가 APK 를 만들어 Releases 의 `latest` 에 올립니다.
 (build.yml 은 `.github/workflows/build.yml` 경로로 올려야 합니다)
+<!--trigger-->
